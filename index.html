@@ -1,13 +1,31 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" 
-    href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
-    <title>TRACKER 9000 EX</title>
+<title>GENREAL TRACKER 999X</title>
 </head>
+
 <body>
-    <h1>TRACKER 9000 EX</h1>
-    
+    <main class="tracker">
+        <header class="tracker__header">
+            <div>
+                <p class="eyebrow">GENREAL TRACKER 999X</p>
+                <h1>YOUR TRACKER</h1>
+            </div>
+            <p class="progress" id="progress" aria-live="polite">0 of 0 completed</p>
+        </header>
+
+        <form class="add-habit" id="habit-form">
+            <label class="sr-only" for="habit-input">New habits maker</label>
+            <input id="habit-input" name="habit" type="text"
+                placeholder="Add habits here..." autocomplete="off" required>
+            <button type="submit">Add habits</button>
+        </form>
+
+        <ul class="habit-list" id="habit-list"></ul>
+    </main>
 </body>
+</html>
